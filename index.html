@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gift Cards Hub – Claim Your Free Rewards</title>
+  <style>
+    /* Reset */
+    * { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif;}
+    body { background: #f4f4f9; }
+    
+    /* Container */
+    .container { max-width: 700px; margin: 50px auto; background:#fff; border-radius:15px; padding:20px; box-shadow: 0 8px 20px rgba(0,0,0,0.15);}
+    
+    h1 { text-align:center; color:#333; font-size:28px; margin-bottom:10px;}
+    .live-counter { text-align:center; color:#888; margin-bottom:20px; }
+    
+    /* Cards */
+    .cards { display:flex; flex-direction: column; gap:15px; }
+    .card { background: linear-gradient(135deg,#e0f7fa,#b2ebf2); padding:20px; border-radius:12px; text-align:center; transition: transform 0.3s; cursor:pointer;}
+    .card:hover { transform: translateY(-5px); }
+    .card h2 { color:#00796b; margin-bottom:15px; }
+    .card button { background:#00796b; color:#fff; border:none; padding:12px 25px; font-size:16px; border-radius:6px; cursor:pointer; transition: background 0.3s; }
+    .card button:hover { background:#004d40; }
+
+    /* Steps */
+    .steps { background:#f1f8e9; padding:15px; border-radius:10px; margin-top:30px; }
+    .steps h3 { margin-bottom:10px; color:#33691e; }
+    .steps ol { margin-left:20px; }
+    
+    /* Responsive */
+    @media (min-width:600px){
+      .cards { flex-direction: row; justify-content: space-between; }
+      .card { flex:1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Gift Cards Hub – Claim Your Free Rewards</h1>
+    <p class="live-counter" id="liveCounter">Users claimed today: 124</p>
+
+    <div class="cards">
+      <div class="card">
+        <h2>Roblox Gift Card</h2>
+        <button onclick="window.location.href='#'">Claim Now</button>
+      </div>
+      <div class="card">
+        <h2>Xbox Gift Card</h2>
+        <button onclick="window.location.href='https://singingfiles.com/show.php?l=0&u=921650&id=73209'">Claim Now</button>
+      </div>
+      <div class="card">
+        <h2>Amazon Gift Card</h2>
+        <button onclick="window.location.href='#'">Claim Now</button>
+      </div>
+    </div>
+
+    <div class="steps">
+      <h3>How it works:</h3>
+      <ol>
+        <li>Choose your card</li>
+        <li>Complete a quick verification</li>
+        <li>Get your code instantly</li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script>
+    // Fake live counter increment
+    let counter = 124;
+    setInterval(() => {
+      counter += Math.floor(Math.random() * 3); // random increase
+      document.getElementById('liveCounter').textContent = 'Users claimed today: ' + counter;
+    }, 3000);
+  </script>
+</body>
+</html>
